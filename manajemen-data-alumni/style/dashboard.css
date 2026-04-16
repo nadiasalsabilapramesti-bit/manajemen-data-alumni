@@ -1,0 +1,196 @@
+/* --- FILE DASHBOARD.CSS GABUNGAN FINAL (KUNING SOLID & JUDUL TENGAH) --- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f0f4f8;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Wrapper Utama */
+.main-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.role-label {
+    position: absolute;
+    top: 15px;
+    left: 40px;
+    padding: 8px 20px; /* samakan feel dengan logout */
+    font-size: 13px;
+    font-weight: bold;
+    color: #ffffff !important; /* TEXT PUTIH */
+    background-color: #6c5ce7 !important; /* warna solid biar mirip tombol */
+    border-radius: 5px; /* samakan dengan logout */
+    z-index: 1000 !important;
+    text-transform: uppercase;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.role-label.admin, 
+.role-label.user { 
+    background-color: #2d47da !important; 
+    opacity: 1 !important;
+}
+
+header {
+    background: #2c3e50;
+    padding: 25px 50px;
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+
+/* Nav Container - Grid agar Judul di Tengah */
+.nav-container {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr; 
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Judul Tengah */
+.nav-container h2 {
+    grid-column: 2;
+    font-size: 20px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    margin-top: 5px;
+}
+
+/* Logout tetap di kanan */
+.logout {
+    grid-column: 3;
+    justify-self: end;
+    background: #ff5e5e;
+    color: white;
+    text-decoration: none;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.logout:hover {
+    background: #e74c3c;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.card {
+    background: white;
+    width: 100%;
+    max-width: 1100px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.card-header h3 {
+    color: #345e9a;
+    font-size: 22px;
+}
+
+/* Area Search & Tambah */
+.header-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.header-actions form {
+    display: flex;
+    align-items: center;
+}
+
+.search-input {
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    width: 200px;
+}
+
+.tambah {
+    background: #345e9a;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tambah:hover {
+    background: #2c4d7d;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #345e9a;
+    color: white;
+    text-align: left;
+    padding: 14px;
+    font-size: 14px;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    color: #333;
+}
+
+tr:nth-child(even) { background: #f9f9f9; }
+tr:hover { background: #f1f5f9; }
+
+.edit, .hapus {
+    padding: 6px 14px;
+    text-decoration: none;
+    border-radius: 4px;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    margin-right: 5px;
+    display: inline-block;
+}
+
+.edit { background: #3498db; }
+.hapus { background: #ff5e5e; }
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #345e9a;
+    color: white;
+    font-size: 14px;
+    margin-top: auto;
+}
